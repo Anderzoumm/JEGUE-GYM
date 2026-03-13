@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="formulario.css" media="">
+</head>
+
+<body>
+
+
+    <header>
+
+        <h1>Academia JUEGUE</h1>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#maquinas">Máquinas</a>
+            <a href="#profissionais">Profissionais</a>
+            <a href="#formulario">Formulario </a>
+        </nav>
+
+    </header>
+
+    <section id="sobre">
+
+        <div class="sobre">
+
+            <img src="img/logo.png">
+
+            <div class="texto">
+
+                <h2>Sobre a Academia</h2>
+                <br>
+                <p>
+                    A Academia JUEGUE foi criada com o objetivo de oferecer um ambiente
+                    moderno, seguro e motivador para todas as pessoas que desejam melhorar
+                    sua saúde e qualidade de vida. Nosso espaço conta com equipamentos
+                    de musculação de alta qualidade, área de cardio e profissionais
+                    capacitados para orientar cada aluno durante os treinos.
+                </p>
+                <br>
+                <p>
+                    Na JUEGUE acreditamos que a prática de atividades físicas é essencial
+                    para o bem-estar físico e mental. Por isso, buscamos oferecer um
+                    ambiente acolhedor, onde iniciantes e atletas mais experientes
+                    possam treinar com conforto e segurança.
+                </p>
+                <br>
+                <p>
+                    Além dos equipamentos modernos, nossa equipe de profissionais está
+                    sempre pronta para auxiliar os alunos na execução correta dos exercícios,
+                    montagem de treinos e acompanhamento da evolução física. Nosso objetivo
+                    é ajudar cada aluno a alcançar seus resultados de forma saudável e
+                    eficiente.
+                </p>
+                <br>
+                <p>
+                    Seja para ganhar massa muscular, melhorar o condicionamento físico,
+                    emagrecer ou simplesmente manter uma rotina ativa, a Academia JUEGUE
+                    está preparada para receber você e fazer parte da sua jornada
+                    de transformação e saúde.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="maquinas">
+
+        <h2>Nossas Máquinas</h2>
+
+        <div class="maquinas">
+
+            <img src="img/maquina1.png">
+            <img src="img/maquina2.png">
+            <img src="img/maquina3.png">
+
+        </div>
+
+    </section>
+
+    <section id="profissionais">
+
+        <h2>Nossos Profissionais</h2>
+
+        <div class="profissionais">
+
+            <div>
+                <img src="img/prof1.png">
+                <p>Personal Trainer</p>
+            </div>
+
+            <div>
+                <img src="img/prof2.png">
+                <p>Instrutora</p>
+            </div>
+
+            <div>
+                <img src="img/prof3.png">
+                <p>Treinador</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div>
+        <h1 id="titulo"><strong>Cadastro na academia JEGUE GYM</strong></h1>
+        <br>
+    </div>
+
+    <form id="formulario">
+
+        <fieldset class="grupo">
+
+            <p><strong>Cadastro</strong></p>
+
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" name="nome" id="nome" required>
+            </div>
+
+            <div class="campo">
+                <label for="idade">Idade</label>
+                <input type="number" name="idade" id="idade" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required><br>
+            </div>
+
+
+            <div class="campo">
+                <label for="plano"><strong>Escolha um plano de assinatura</strong></label>
+                <label>
+                    <input type="radio" name="plano" value="mensal" checked>Mensal - 70,00R$
+                </label>
+                <br>
+                <label>
+                    <input type="radio" name="plano" value="anual">Anual - 750,00R$
+                </label>
+                <br>
+                <label>
+                    <input type="radio" name="plano" value="vitalicio">Vitalicio - 49,90R$ p/mês
+                </label>
+            </div>
+
+            <div class="campo">
+                <label for="nivel"><strong>Nivel de treinamento</strong></label>
+                <select id="nivel" required>
+                    <option selected disabled value="">Selecione</option>
+                    <option>Iniciante</option>
+                    <option>Mediano</option>
+                    <option>Avançado</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label><strong>Quais grupamentos musculares gostaria de priorizar?</strong></label><br>
+                <input type="checkbox" name="grupo1" value="grupo1">
+                <label for="grupo1">Quadriceps</label>
+                <input type="checkbox" name="grupo2" value="grupo2">
+                <label for="grupo2">Posterior de coxa</label>
+                <input type="checkbox" name="grupo3" value="grupo3">
+                <label for="grupo3">Gluteo</label>
+                <input type="checkbox" name="grupo4" value="grupo4">
+                <label for="grupo4">Costas</label>
+                <input type="checkbox" name="grupo5" value="grupo5">
+                <label for="grupo5">Peito</label>
+                <input type="checkbox" name="grupo6" value="grupo6">
+                <label for="grupo6">Braço</label>
+            </div>
+
+            <div class="campo">
+                <label for="objetivo"><strong>Conte um pouco sobre seus objetivos na JEGUE GYM:</strong></label><br>
+                <textarea row="6" style="width: 29em;" name="objetivo" id="objetivo"></textarea>
+            </div>
+
+        </fieldset>
+        <button class="botao" type="submit">Concluido</button>
+
+
+    </form>
+</body>
+
+</html>
