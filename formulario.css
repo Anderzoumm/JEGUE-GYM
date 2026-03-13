@@ -1,7 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* RESET GERAL DO CSS */
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; /* Melhor controle de tamanho dos elementos */
+}
+
+
+/*A pagina em geral*/
 body {
-    font-family: Arial;
+    background-color: white;
+    font-family: sans-serif;
+    color: black;
+
+    display: flex;           
+    flex-direction: column;
+    align-items: center;
     margin: 0;
 }
+
 
 /* cabeçalho */
 
@@ -19,12 +41,14 @@ header {
 
 nav a {
     color: white;
-    margin-right: 20px;
-    text-decoration: none;
+    margin-right: 100px;
 }
 
 /* espaço para o conteúdo */
 
+
+
+/*espaçamento de cada section */
 section {
     margin-top: 120px;
     padding: 20px;
@@ -33,21 +57,23 @@ section {
 /* sobre */
 
 .sobre {
-    display: flex;
+    display: flex; /* Coloca os elementos lado a lado */
     gap: 30px;
 }
 
 .sobre img {
     width: 400px;
     height:400px;
-    object-fit: cover;
+    object-fit:cover; /*serve para ajustar a foto sem deformar*/
+    background-color: black;
+    border-radius: 100%;
 }
 
 /* maquinas */
 
 .maquinas img {
     width: 200px;
-    margin: 10px;
+    margin: 100px;
 }
 
 /* profissionais */
@@ -58,10 +84,11 @@ section {
 }
 
 .profissionais img {
-    width: 150px;
-    height: 150px;
+    width: 300px;
+    height: 300px;
     border-radius: 50%;
     object-fit: cover;
+    margin: 50px;
 }
 
 
@@ -69,30 +96,11 @@ section {
 
 /*formulario */
 
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: aliceblue;
-    font-family: sans-serif;
-    color: #59429d;
-
-    display: flex;           
-    flex-direction: column;
-    align-items: center;
-}
-
-
-
 #titulo {
     font-family: sans-serif;
-    color: blueviolet;
+    color: rgb(228, 3, 3);
     text-align: center;
-    margin-top: 30px;
+    margin-top: 100px;  
 }
 
 form {
@@ -100,18 +108,16 @@ form {
 }
 
 fieldset {
-    border: 0;
+    border: 0; /*tira a borda automatica que os form cria*/ 
 }
 
-input,
-select,
-textarea,
-button {
+input,select,textarea,button {
     border-radius: 5px;
 }
 
 .campo {
-    margin-bottom: 1em;
+    margin-bottom: 1pc; 
+
 }
 
 .campo label {
@@ -124,29 +130,26 @@ button {
 .campo input[type="number"],
 .campo select,
 .campo textarea {
-    width: 100%;
-    padding: 0.4em;
-    border: 1px solid #59429d;
-    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+    width: 100%; /*para ocuupar todo o espaço do formulario e nn fica aquela coisa feia de entrar em espaço pequeno*/ 
+    padding: 8px;  /*"altura dos inputs"*/
+    border: 1px solid rgb(228, 3, 3);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2); /*sombrinha ne profissionaaal*/
 }
 
-.campo input:focus,
-.campo select:focus,
-.campo textarea:focus {
-    background: #E0E0F8;
-}
+
 
 .botao {
-    font-size: 1.2em;
-    background: #59429d;
+    font-size: 30px;
+    background: rgb(228, 3, 3);
     border: 0;
     color: #fff;
     padding: 10px;
+
     width: 100%;
     cursor: pointer;
-    margin-top: 10px;
+    margin-top: 5px;
 }
 
 .botao:hover {
-    background: #ccbbff;
+    background: #ff0101;
 }
